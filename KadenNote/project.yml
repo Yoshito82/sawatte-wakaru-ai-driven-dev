@@ -1,0 +1,42 @@
+name: KadenNote
+options:
+  bundleIdPrefix: com.kadennote
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+targets:
+  KadenNote:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: KadenNote
+    info:
+      path: Generated/Info.plist
+      properties:
+        CFBundleDisplayName: カデンノート
+        UILaunchScreen: {}
+        ITSAppUsesNonExemptEncryption: false
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kadennote.app
+        PRODUCT_NAME: カデンノート
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: YES
+        DEVELOPMENT_ASSET_PATHS: ""
+    schemes:
+      KadenNote:
+        build:
+          targets:
+            KadenNote: all
+        run:
+          config: Debug
+        archive:
+          config: Release
